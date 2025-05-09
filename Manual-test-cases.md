@@ -1,0 +1,1 @@
+This section contains a collection of manual test cases to verify a stable release.
